@@ -2,7 +2,7 @@
 
 **Computational architect · AI systems · Full-stack platforms**
 
-I architect and ship **AI-native products and data-heavy systems**—from ingestion and knowledge structure to APIs, UIs, and production operations—so organizations can turn noisy information into **reliable software**.
+I architect and ship End to end **AI-native products and data-heavy systems**—from ingestion and knowledge structure to APIs, UIs, and production operations—so organizations can turn noisy information into **reliable software**.
 
 **Typical focus areas**
 
@@ -16,14 +16,14 @@ I architect and ship **AI-native products and data-heavy systems**—from ingest
 
 Systems that are **specified, observable, and ownable**: clear boundaries between model behavior, data contracts, and application code; sensible tradeoffs on latency, cost, and correctness; and scaffolding that a team can grow into—not one-off demos.
 
-**Stack (representative)**
+**Stack**
 
-Languages: TypeScript, JavaScript, Python  
+Languages: TypeScript, JavaScript, Python, C++  
 Frontend: Next.js, React, Vue, Tailwind CSS, motion/UI polish  
 Backend: Node.js, Express, NestJS, REST, GraphQL  
 Data & infra: PostgreSQL, Supabase, Firebase, Vercel, GCP  
-AI: OpenAI, LangChain, Hugging Face, Vercel AI SDK, Replicate  
-Spatial: Three.js, WebGL, Blender, Unity, Unreal (as needed per product)  
+AI: OpenAI, LangChain, Hugging Face, Vercel AI SDK, Replicate, Docling, GenAI SDK
+Spatial: Three.js, WebGL, Blender, Unity, Unreal Engine, Cesium.js
 
 **Current interests**
 
