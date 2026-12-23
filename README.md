@@ -46,3 +46,5 @@ Open to **technical leadership**, hands-on architecture, and **early-stage build
 Email: [ayush@0xmilord.xyz](mailto:ayush@0xmilord.xyz)  
 Telegram: [@ayushbuilt](https://t.me/ayushbuilt)  
 X: [@0xmilords](https://twitter.com/0xmilords)
+
+YouTube: [@0xmilords](https://www.youtube.com/@0xmilords)
