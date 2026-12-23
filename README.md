@@ -33,6 +33,14 @@ AI-native product architecture, RAG and structured reasoning over large corpora,
 
 Open to **technical leadership**, hands-on architecture, and **early-stage builds** in AI infrastructure, developer tooling, data-heavy SaaS, and serious Web3/DeFi systems—especially where the problem is messy data and the bar is production, not slides.
 
+**Selected open-source projects**
+
+- [0xstack](https://github.com/0xMilord/0xstack) — Next.js starter and CLI for SaaS and internal applications.
+- [better-seo-js](https://github.com/0xMilord/better-seo-js) — SEO tooling for modern apps, including metadata and structured data.
+- [better-logger](https://github.com/0xMilord/better-logger) — structured execution-flow logging for modern apps.
+- [better-pwa](https://github.com/0xMilord/better-pwa) — a PWA runtime for offline-first web apps.
+- [better-uuid](https://github.com/0xMilord/better-uuid) — TypeScript-first, Rust-powered identifiers compiled to WebAssembly.
+
 **Contact**
 
 Email: [ayush@0xmilord.xyz](mailto:ayush@0xmilord.xyz)  
